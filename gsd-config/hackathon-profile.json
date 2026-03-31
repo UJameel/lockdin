@@ -1,0 +1,14 @@
+{
+  "granularity": "coarse",
+  "git": {
+    "commits": "atomic",
+    "isolation": "none"
+  },
+  "workflow": {
+    "discuss_phase": "brief",
+    "research_phase": "skip",
+    "plan_phase": "standard",
+    "verify_phase": "quick"
+  },
+  "notes": "Hackathon mode — speed over thoroughness. Plans should be atomic (max 3 tasks each). Verify quickly — working demo beats perfect code. Reference the Obsidian vault at ../vault-template/ for project context, sponsor docs, and architecture decisions."
+}
