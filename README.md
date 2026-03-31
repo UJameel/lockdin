@@ -47,24 +47,23 @@ Every skill reads from and writes to the Obsidian vault. Context flows forward. 
 ## Quick Start
 
 ```bash
-# Clone the repo
-git clone https://github.com/UJameel/lockdin.git
+# Clone and install skills (one command)
+git clone https://github.com/UJameel/lockdin.git && ./lockdin/install.sh
 
 # Copy the vault template for your hackathon
-cp -r lockdin/vault-template my-hackathon-vault
+cp -r lockdin/vault-template ~/my-hackathon-vault
 
-# Open the vault in Obsidian
-# Then run the engine skill in Claude Code
+# Open the vault in Obsidian, then in Claude Code:
+/lockdin-engine
 ```
 
-### Using with Claude Code
-Skills are auto-detected from the `skills/` directory. Run `lockdin-engine` to start the guided workflow, or invoke any skill directly.
+That's it. The install script copies all 15 skills to `~/.claude/skills/` so they're available globally in Claude Code. Run `/lockdin-engine` to start the guided workflow, or invoke any skill directly (e.g. `/idea-engine`).
 
-### Using with Cursor / Windsurf
-Copy `.cursorrules` to your project root. Reference individual skills from `skills/` as needed.
+### Other editors
 
-### Using with ChatGPT / Codex
-Paste the contents of `chatgpt-system-prompt.md` as your system prompt. It's a condensed version of all 15 skills.
+**Cursor / Windsurf** — Copy `.cursorrules` to your project root. Reference individual skills from `skills/` as needed.
+
+**ChatGPT / Codex** — Paste the contents of `chatgpt-system-prompt.md` as your system prompt. It's a condensed version of all 15 skills.
 
 ## Skill Reference
 
