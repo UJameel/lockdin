@@ -24,6 +24,6 @@ done
 echo "Installed $count Lockdin skills to $SKILLS_DIR"
 echo ""
 echo "Next steps:"
-echo "  1. Copy the vault template:  cp -r $(pwd)/vault-template ~/my-hackathon-vault"
+echo "  1. Copy the vault template:  cp -r lockdin/vault-template ~/my-hackathon-vault"
 echo "  2. Open it in Obsidian"
 echo "  3. Run /lockdin-engine in Claude Code"
