@@ -3,6 +3,27 @@
 
 set -e
 
+# ─────────────────────────────────────────────
+#  ASCII Banner
+# ─────────────────────────────────────────────
+cat << 'BANNER'
+
+██╗      ██████╗  ██████╗██╗  ██╗███████╗██████╗     ██╗███╗   ██╗
+██║     ██╔═══██╗██╔════╝██║ ██╔╝██╔════╝██╔══██╗    ██║████╗  ██║
+██║     ██║   ██║██║     █████╔╝ █████╗  ██║  ██║    ██║██╔██╗ ██║
+██║     ██║   ██║██║     ██╔═██╗ ██╔══╝  ██║  ██║    ██║██║╚██╗██║
+███████╗╚██████╔╝╚██████╗██║  ██╗███████╗██████╔╝    ██║██║ ╚████║
+╚══════╝ ╚═════╝  ╚═════╝╚═╝  ╚═╝╚══════╝╚═════╝     ╚═╝╚═╝  ╚═══╝
+
+         The hackathon operating system. Lock in. Ship. Win.
+         ─────────────────────────────────────────────────────
+
+BANNER
+
+# ─────────────────────────────────────────────
+#  Install
+# ─────────────────────────────────────────────
+
 SKILLS_DIR="$HOME/.claude/skills"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 SOURCE="$SCRIPT_DIR/skills"
@@ -21,9 +42,17 @@ for skill in "$SOURCE"/*/; do
   count=$((count + 1))
 done
 
-echo "Installed $count Lockdin skills to $SKILLS_DIR"
+echo "  ✓ Installed $count Lockdin skills → $SKILLS_DIR"
 echo ""
-echo "Next steps:"
-echo "  1. Copy the vault template:  cp -r lockdin/vault-template ~/my-hackathon-vault"
-echo "  2. Open it in Obsidian"
-echo "  3. Run /lockdin-engine in Claude Code"
+echo "  Next steps:"
+echo "    1. Copy the vault template:"
+echo "       cp -r $(basename "$SCRIPT_DIR")/vault-template ~/my-hackathon-vault"
+echo ""
+echo "    2. Open it in Obsidian"
+echo ""
+echo "    3. Start the engine in Claude Code:"
+echo "       /lockdin-engine"
+echo ""
+echo "  ─────────────────────────────────────────────────────"
+echo "  Two hackathons. Two wins. You're next."
+echo ""

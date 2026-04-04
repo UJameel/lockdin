@@ -17,3 +17,7 @@ Thumbs.db
 
 # Planning (if using GSD locally)
 .planning/
+
+# Local hackathon briefs (keep off GitHub)
+lockdin-brief.md
+*-brief.md
