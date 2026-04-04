@@ -244,7 +244,7 @@ Want to improve a skill or add a new phase?
 
 ## Built By
 
-**Usman Jameel** — SWE @ [Luca AI](https://www.luca.ai) · 2 hackathons entered, 2 won.
+**Usman Jameel** — SWE @ [Luca AI](https://ask-luca.com/) · 2 hackathons entered, 2 won.
 
 [![GitHub](https://img.shields.io/badge/GitHub-UJameel-black?logo=github)](https://github.com/UJameel)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-usmanjameel1-blue?logo=linkedin)](https://www.linkedin.com/in/usmanjameel1/)
